@@ -1,0 +1,163 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mt574\\source\\repos\\Sistema_Academico\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{79F1953B-74B5-4939-909D-8F8EEFB33530}|Sistema_Academico\\Sistema_Academico.csproj|c:\\users\\mt574\\source\\repos\\sistema_academico\\sistema_academico\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79F1953B-74B5-4939-909D-8F8EEFB33530}|Sistema_Academico\\Sistema_Academico.csproj|solutionrelative:sistema_academico\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79F1953B-74B5-4939-909D-8F8EEFB33530}|Sistema_Academico\\Sistema_Academico.csproj|c:\\users\\mt574\\source\\repos\\sistema_academico\\sistema_academico\\estudiante.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79F1953B-74B5-4939-909D-8F8EEFB33530}|Sistema_Academico\\Sistema_Academico.csproj|solutionrelative:sistema_academico\\estudiante.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79F1953B-74B5-4939-909D-8F8EEFB33530}|Sistema_Academico\\Sistema_Academico.csproj|c:\\users\\mt574\\source\\repos\\sistema_academico\\sistema_academico\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79F1953B-74B5-4939-909D-8F8EEFB33530}|Sistema_Academico\\Sistema_Academico.csproj|solutionrelative:sistema_academico\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79F1953B-74B5-4939-909D-8F8EEFB33530}|Sistema_Academico\\Sistema_Academico.csproj|c:\\users\\mt574\\source\\repos\\sistema_academico\\sistema_academico\\mysqlacademicservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79F1953B-74B5-4939-909D-8F8EEFB33530}|Sistema_Academico\\Sistema_Academico.csproj|solutionrelative:sistema_academico\\mysqlacademicservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79F1953B-74B5-4939-909D-8F8EEFB33530}|Sistema_Academico\\Sistema_Academico.csproj|c:\\users\\mt574\\source\\repos\\sistema_academico\\sistema_academico\\docente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79F1953B-74B5-4939-909D-8F8EEFB33530}|Sistema_Academico\\Sistema_Academico.csproj|solutionrelative:sistema_academico\\docente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79F1953B-74B5-4939-909D-8F8EEFB33530}|Sistema_Academico\\Sistema_Academico.csproj|C:\\Users\\mt574\\source\\repos\\Sistema_Academico\\sistema_academico\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{79F1953B-74B5-4939-909D-8F8EEFB33530}|Sistema_Academico\\Sistema_Academico.csproj|solutionrelative:sistema_academico\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79F1953B-74B5-4939-909D-8F8EEFB33530}|Sistema_Academico\\Sistema_Academico.csproj|c:\\users\\mt574\\source\\repos\\sistema_academico\\sistema_academico\\usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79F1953B-74B5-4939-909D-8F8EEFB33530}|Sistema_Academico\\Sistema_Academico.csproj|solutionrelative:sistema_academico\\usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79F1953B-74B5-4939-909D-8F8EEFB33530}|Sistema_Academico\\Sistema_Academico.csproj|c:\\users\\mt574\\source\\repos\\sistema_academico\\sistema_academico\\validacionesusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79F1953B-74B5-4939-909D-8F8EEFB33530}|Sistema_Academico\\Sistema_Academico.csproj|solutionrelative:sistema_academico\\validacionesusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79F1953B-74B5-4939-909D-8F8EEFB33530}|Sistema_Academico\\Sistema_Academico.csproj|C:\\Users\\mt574\\source\\repos\\Sistema_Academico\\sistema_academico\\asignarmaterias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{79F1953B-74B5-4939-909D-8F8EEFB33530}|Sistema_Academico\\Sistema_Academico.csproj|solutionrelative:sistema_academico\\asignarmaterias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mt574\\source\\repos\\Sistema_Academico\\Sistema_Academico\\Program.cs",
+              "RelativeDocumentMoniker": "Sistema_Academico\\Program.cs",
+              "ToolTip": "C:\\Users\\mt574\\source\\repos\\Sistema_Academico\\Sistema_Academico\\Program.cs",
+              "RelativeToolTip": "Sistema_Academico\\Program.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAAwI0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T23:49:54.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Estudiante.cs",
+              "DocumentMoniker": "C:\\Users\\mt574\\source\\repos\\Sistema_Academico\\Sistema_Academico\\Estudiante.cs",
+              "RelativeDocumentMoniker": "Sistema_Academico\\Estudiante.cs",
+              "ToolTip": "C:\\Users\\mt574\\source\\repos\\Sistema_Academico\\Sistema_Academico\\Estudiante.cs",
+              "RelativeToolTip": "Sistema_Academico\\Estudiante.cs",
+              "ViewState": "AgIAAPQCAAAAAAAAAAAAwB4DAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T20:35:35.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MySqlAcademicService.cs",
+              "DocumentMoniker": "C:\\Users\\mt574\\source\\repos\\Sistema_Academico\\Sistema_Academico\\MySqlAcademicService.cs",
+              "RelativeDocumentMoniker": "Sistema_Academico\\MySqlAcademicService.cs",
+              "ToolTip": "C:\\Users\\mt574\\source\\repos\\Sistema_Academico\\Sistema_Academico\\MySqlAcademicService.cs",
+              "RelativeToolTip": "Sistema_Academico\\MySqlAcademicService.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAjwDAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T20:05:44.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Docente.cs",
+              "DocumentMoniker": "C:\\Users\\mt574\\source\\repos\\Sistema_Academico\\Sistema_Academico\\Docente.cs",
+              "RelativeDocumentMoniker": "Sistema_Academico\\Docente.cs",
+              "ToolTip": "C:\\Users\\mt574\\source\\repos\\Sistema_Academico\\Sistema_Academico\\Docente.cs",
+              "RelativeToolTip": "Sistema_Academico\\Docente.cs",
+              "ViewState": "AgIAAAgCAAAAAAAAAAAjwBwCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T20:38:06.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\mt574\\source\\repos\\Sistema_Academico\\Sistema_Academico\\Form1.cs",
+              "RelativeDocumentMoniker": "Sistema_Academico\\Form1.cs",
+              "ToolTip": "C:\\Users\\mt574\\source\\repos\\Sistema_Academico\\Sistema_Academico\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Sistema_Academico\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T20:05:37.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Estudiante.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\mt574\\source\\repos\\Sistema_Academico\\Sistema_Academico\\Estudiante.Designer.cs",
+              "RelativeDocumentMoniker": "Sistema_Academico\\Estudiante.Designer.cs",
+              "ToolTip": "C:\\Users\\mt574\\source\\repos\\Sistema_Academico\\Sistema_Academico\\Estudiante.Designer.cs",
+              "RelativeToolTip": "Sistema_Academico\\Estudiante.Designer.cs",
+              "ViewState": "AgIAAMwAAAAAAAAAAADwv/YAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T21:39:12.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ValidacionesUsuarios.cs",
+              "DocumentMoniker": "C:\\Users\\mt574\\source\\repos\\Sistema_Academico\\Sistema_Academico\\ValidacionesUsuarios.cs",
+              "RelativeDocumentMoniker": "Sistema_Academico\\ValidacionesUsuarios.cs",
+              "ToolTip": "C:\\Users\\mt574\\source\\repos\\Sistema_Academico\\Sistema_Academico\\ValidacionesUsuarios.cs",
+              "RelativeToolTip": "Sistema_Academico\\ValidacionesUsuarios.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAADwv04AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T20:47:57.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Usuarios.cs",
+              "DocumentMoniker": "C:\\Users\\mt574\\source\\repos\\Sistema_Academico\\Sistema_Academico\\Usuarios.cs",
+              "RelativeDocumentMoniker": "Sistema_Academico\\Usuarios.cs",
+              "ToolTip": "C:\\Users\\mt574\\source\\repos\\Sistema_Academico\\Sistema_Academico\\Usuarios.cs",
+              "RelativeToolTip": "Sistema_Academico\\Usuarios.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T20:48:43.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AsignarMaterias.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\mt574\\source\\repos\\Sistema_Academico\\Sistema_Academico\\AsignarMaterias.cs",
+              "RelativeDocumentMoniker": "Sistema_Academico\\AsignarMaterias.cs",
+              "ToolTip": "C:\\Users\\mt574\\source\\repos\\Sistema_Academico\\Sistema_Academico\\AsignarMaterias.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Sistema_Academico\\AsignarMaterias.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T20:05:35.462Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

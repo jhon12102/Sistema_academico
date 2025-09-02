@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Sistema_Academico": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "ATLAS_CONN": "mongodb+srv://mt5749654:Mi%40clave%232023@cluster0.4g4q0bv.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
+      }
+    }
+  }
+}
