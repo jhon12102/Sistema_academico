@@ -39,7 +39,7 @@ namespace Sistema_Academico
 
             // ⚠️ Fallback unificado con Program.cs
             if (string.IsNullOrWhiteSpace(cs))
-                cs = "mongodb+srv://mt5749654:i6pVuswQI98p7QeS@cluster0.4g4q0bv.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0";
+                cs = "usar el personal o local (mongodb://localhost:27017)s";
             if (string.IsNullOrWhiteSpace(db))
                 db = "SistemaAcademico";
 
